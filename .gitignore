@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pt
+*.pth
+/CF100/
+/ImageNetA/
+/ImageNetR3/
+/domainnet-verify/
+wandb/
